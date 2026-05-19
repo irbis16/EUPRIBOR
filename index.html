@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="analogues" id="analogues">
+      <div class="inner padd">
+        <h2 class="analogues__title h2">Подбор аналогов</h2>
+
+        <div class="analogues__top">
+          <div class="analogues__intro">
+            <p>
+              Ищете замену зарубежному оборудованию или не&nbsp;знаете, что
+              лучше подойдёт для текущей задачи?
+            </p>
+            <p>Наши специалисты помогут вам с выбором</p>
+          </div>
+
+          <div class="analogues__visual">
+            <img
+              src="https://eupribor.ru/local/templates/europribor/img/analogues.png"
+              alt="Подбор аналогов"
+              class="analogues__image"
+            />
+          </div>
+        </div>
+
+        <form
+          action=""
+          method="post"
+          enctype="multipart/form-data"
+          class="analogues__form analog-form form"
+          id="analog-form_main"
+          novalidate
+        >
+          <div class="form__grid">
+            <div class="form__field">
+              <label for="analog-name_main" class="form__label"
+                >Ваше имя *</label
+              >
+              <input
+                type="text"
+                name="name"
+                class="form__input"
+                id="analog-name_main"
+                autocomplete="name"
+                required
+              />
+              <span class="form__error">Укажите имя</span>
+            </div>
+
+            <div class="form__field">
+              <label for="analog-phone_main" class="form__label"
+                >Телефон *</label
+              >
+              <input
+                type="tel"
+                name="phone"
+                class="form__input phone-mask"
+                id="analog-phone_main"
+                autocomplete="tel"
+                placeholder="+7 ___ ___-__-__"
+                value="+7 "
+              />
+              <span class="form__error">Укажите корректный телефон</span>
+            </div>
+
+            <div class="form__field">
+              <label for="analog-brand_main" class="form__label"
+                >Бренд / производитель *</label
+              >
+              <input
+                type="text"
+                name="brand"
+                class="form__input"
+                id="analog-brand_main"
+                placeholder="Например: Siemens, WIKA, Omron"
+                required
+              />
+              <span class="form__error">Укажите бренд или производителя</span>
+            </div>
+
+            <div class="form__field">
+              <label for="analog-model_main" class="form__label"
+                >Артикул / модель *</label
+              >
+              <input
+                type="text"
+                name="model"
+                class="form__input"
+                id="analog-model_main"
+                placeholder="Введите полный код или модель"
+                required
+              />
+              <span class="form__error">Укажите артикул или модель</span>
+            </div>
+
+            <div class="form__field form__field--wide">
+              <label for="analog-type_main" class="form__label"
+                >Тип оборудования *</label
+              >
+              <input
+                type="text"
+                name="equipment_type"
+                class="form__input"
+                id="analog-type_main"
+                placeholder="Датчик давления, расходомер, уровнемер, реле, контроллер..."
+                required
+              />
+              <span class="form__error">Укажите тип оборудования</span>
+            </div>
+          </div>
+
+          <button
+            class="form__more js-analogues-more"
+            type="button"
+            aria-expanded="false"
+            aria-controls="analogues-extra"
+          >
+            <span class="form__more-icon">+</span>
+            <span>Указать дополнительные данные для точного подбора</span>
+          </button>
+
+          <div class="form__extra" id="analogues-extra" hidden>
+            <div class="form__extra-title">Дополнительные данные</div>
+
+            <div class="form__grid">
+              <div class="form__field">
+                <label for="analog-task_main" class="form__label"
+                  >Что нужно подобрать?</label
+                >
+                <select
+                  name="task_type"
+                  class="form__input form__select"
+                  id="analog-task_main"
+                >
+                  <option value="">Выберите вариант</option>
+                  <option value="Полный аналог">Полный аналог</option>
+                  <option value="Российский аналог">Российский аналог</option>
+                  <option value="Более доступная замена">
+                    Более доступная замена
+                  </option>
+                  <option value="Срочная замена из наличия">
+                    Срочная замена из наличия
+                  </option>
+                  <option value="Аналог снятого с производства оборудования">
+                    Аналог снятого с производства оборудования
+                  </option>
+                  <option value="Нужна консультация">Нужна консультация</option>
+                </select>
+              </div>
+
+              <div class="form__field">
+                <label for="analog-email_main" class="form__label"
+                  >E-mail</label
+                >
+                <input
+                  type="email"
+                  name="email"
+                  class="form__input"
+                  id="analog-email_main"
+                  autocomplete="email"
+                  placeholder="mail@example.ru"
+                />
+                <span class="form__error">Укажите корректный e-mail</span>
+              </div>
+
+              <div class="form__field form__field--wide">
+                <label for="analog-params_main" class="form__label"
+                  >Основные характеристики / параметры</label
+                >
+                <textarea
+                  name="params"
+                  class="form__input form__textarea"
+                  id="analog-params_main"
+                  placeholder="Например: диапазон измерения, выходной сигнал, питание, резьба, присоединение, рабочая среда, температура, материал, класс точности."
+                ></textarea>
+              </div>
+
+              <div class="form__field">
+                <label for="analog-qty_main" class="form__label"
+                  >Количество</label
+                >
+                <input
+                  type="text"
+                  name="quantity"
+                  class="form__input"
+                  id="analog-qty_main"
+                  placeholder="Например: 1 шт., 5 шт., партия 20 шт."
+                />
+              </div>
+
+              <div class="form__field">
+                <label for="analog-deadline_main" class="form__label"
+                  >Желаемый срок поставки</label
+                >
+                <select
+                  name="deadline"
+                  class="form__input form__select"
+                  id="analog-deadline_main"
+                >
+                  <option value="">Выберите вариант</option>
+                  <option value="Срочно">Срочно</option>
+                  <option value="В течение недели">В течение недели</option>
+                  <option value="В течение месяца">В течение месяца</option>
+                  <option value="Можно под заказ">Можно под заказ</option>
+                  <option value="Уточнить">Уточнить</option>
+                </select>
+              </div>
+
+              <div class="form__field form__field--wide">
+                <label for="analog-file_main" class="form__label"
+                  >Прикрепить фото / файл</label
+                >
+
+                <label class="form__file">
+                  <input
+                    type="file"
+                    name="files[]"
+                    id="analog-file_main"
+                    accept=".pdf,.jpg,.jpeg,.png,.webp"
+                  />
+                  <span class="form__file-button">Выбрать файл</span>
+                  <span class="form__file-text js-file-text"
+                    >Файлы не выбраны</span
+                  >
+                </label>
+
+                <div class="form__file-list js-file-list"></div>
+
+                <div class="form__hint">
+                  Можно прикрепить фото прибора, паспорта или спецификации.
+                  Допустимые форматы: pdf, jpg, jpeg, png, webp. До 5 файлов,
+                  общий объём — до 10 МБ.
+                </div>
+
+                <span class="form__error"
+                  >Проверьте формат и размер файлов</span
+                >
+              </div>
+
+              <div class="form__field form__field--wide">
+                <label for="analog-comment_main" class="form__label"
+                  >Комментарий / описание задачи</label
+                >
+                <textarea
+                  name="comment"
+                  class="form__input form__textarea"
+                  id="analog-comment_main"
+                  placeholder="Кратко опишите задачу: замена вышедшего из строя прибора, подбор для проекта, срочная поставка и т.д."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="form__bottom">
+            <label class="form__agreement">
+              <input name="personal" type="checkbox" value="Y" required />
+              <span>
+                Нажимая кнопку, вы даёте согласие на&nbsp;обработку своих
+                персональных данных и соглашаетесь с&nbsp;<a href="/policy/"
+                  >Политикой конфиденциальности</a
+                >
+              </span>
+            </label>
+
+            <button class="form__submit button" type="submit">
+              Подобрать аналог
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
